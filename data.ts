@@ -1,4 +1,4 @@
-// Edit everything in this file to make the portfolio yours.
+const withScheme = (href: string) => (/^([a-z][a-z0-9+.-]*:|\/|#)/i.test(href) ? href : `https://${href}`);
 
 export const profile = {
   name: "Mark Aljon Reales",
@@ -8,12 +8,11 @@ export const profile = {
   tagline: "Full Stack Developer: Laravel, React, AWS, and more.",
   links: [
     { label: "GitHub", href: "https://github.com/0IUwUL" },
-    { label: "LinkedIn", href: "www.linkedin.com/in/mark-aljon-reales-729924265" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/mark-aljon-reales-729924265" },
     { label: "Email", href: "mailto:markaljonreales@gmail.com" },
-  ],
+  ].map((l) => ({ ...l, href: withScheme(l.href) })),
 };
 
-// Tech stack, grouped by area. Add/remove categories freely; `icon` picks the card icon.
 export type StackIcon = "frontend" | "backend" | "cloud" | "messaging" | "data" | "tools";
 
 export const skills: { category: string; icon: StackIcon; items: string[] }[] = [
