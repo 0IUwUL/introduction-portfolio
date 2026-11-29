@@ -1,0 +1,26 @@
+// Edit everything in this file to make the portfolio yours.
+
+export const profile = {
+  name: "Mark Aljon Reales",
+  title: "Software Developer",
+  // Rotated through by the typing animation in the hero
+  roles: ["Full-Stack Developer", "Backend Developer"],
+  tagline: "Full Stack Developer: Laravel, React, AWS, and more.",
+  links: [
+    { label: "GitHub", href: "https://github.com/0IUwUL" },
+    { label: "LinkedIn", href: "www.linkedin.com/in/mark-aljon-reales-729924265" },
+    { label: "Email", href: "mailto:markaljonreales@gmail.com" },
+  ],
+};
+
+// Tech stack, grouped by area. Add/remove categories freely; `icon` picks the card icon.
+export type StackIcon = "frontend" | "backend" | "cloud" | "messaging" | "data" | "tools";
+
+export const skills: { category: string; icon: StackIcon; items: string[] }[] = [
+  { category: "Frontend", icon: "frontend", items: ["React"] },
+  { category: "Backend", icon: "backend", items: ["Laravel", "PHP", "REST API"] },
+  { category: "Cloud", icon: "cloud", items: ["AWS", "Lambda", "API Gateway"] },
+  { category: "Messaging", icon: "messaging", items: ["Twilio", "WebSockets", "Postmark"] },
+  { category: "Data Handling", icon: "data", items: ["PostgreSQL", "MySQL"] },
+  { category: "Tools", icon: "tools", items: ["Docker", "Git", "Linux (Ubuntu)", "Postman", "AWS CodeCommit", "CodePipeline", "CodeBuild", "CodeDeploy"] },
+];
